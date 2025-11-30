@@ -1,0 +1,88 @@
+ageGroup,gender,category,total_revenue
+,,Beverages,3020836.0
+,,Dairy,3006220.0
+,,Personal Care,2995646.0
+,,Groceries,2994382.0
+,,Household,2978542.0
+,,Snacks,2944551.0
+,,,94609.0
+,,Other,100.0
+Boomer,Female,Snacks,1251369.0
+Boomer,Female,Groceries,1232233.0
+Boomer,Female,Household,1231096.0
+Boomer,Female,Personal Care,1217640.0
+Boomer,Female,Beverages,1196809.0
+Boomer,Female,Dairy,1185557.0
+Boomer,Male,Snacks,1266795.0
+Boomer,Male,Groceries,1238616.0
+Boomer,Male,Household,1237487.0
+Boomer,Male,Beverages,1226820.0
+Boomer,Male,Personal Care,1210295.0
+Boomer,Male,Dairy,1206943.0
+Gen X,Female,Personal Care,1479308.0
+Gen X,Female,Snacks,1462487.0
+Gen X,Female,Household,1454668.0
+Gen X,Female,Dairy,1444679.0
+Gen X,Female,Beverages,1414236.0
+Gen X,Female,Groceries,1407210.0
+Gen X,Female,,130059.0
+Gen X,Female,Essentials,890.0
+Gen X,Female,Fresh Produce,380.0
+Gen X,Male,Dairy,1489530.0
+Gen X,Male,Beverages,1475399.0
+Gen X,Male,Personal Care,1454492.0
+Gen X,Male,Groceries,1452631.0
+Gen X,Male,Household,1452256.0
+Gen X,Male,Snacks,1451522.0
+Gen X,Male,,132779.0
+Gen Z,Female,Snacks,669071.0
+Gen Z,Female,Groceries,665726.0
+Gen Z,Female,Beverages,658391.0
+Gen Z,Female,Dairy,646776.0
+Gen Z,Female,Personal Care,640254.0
+Gen Z,Female,Household,614621.0
+Gen Z,Female,,73830.0
+Gen Z,Female,Fresh Produce,380.0
+Gen Z,Female,Beverage,140.0
+Gen Z,Female,Snack,40.0
+Gen Z,Male,Dairy,711303.0
+Gen Z,Male,Snacks,708407.0
+Gen Z,Male,Beverages,678290.0
+Gen Z,Male,Personal Care,676069.0
+Gen Z,Male,Groceries,669326.0
+Gen Z,Male,Household,658485.0
+Gen Z,Male,,75839.0
+Millenials,Female,Beverages,1451452.0
+Millenials,Female,Groceries,1433826.0
+Millenials,Female,Dairy,1433795.0
+Millenials,Female,Household,1430267.0
+Millenials,Female,Personal Care,1383151.0
+Millenials,Female,Snacks,1379278.0
+Millenials,Female,,221479.0
+Millenials,Female,Snack,240.0
+Millenials,Female,Essentials,180.0
+Millenials,Male,Personal Care,1449515.0
+Millenials,Male,Household,1448409.0
+Millenials,Male,Dairy,1439979.0
+Millenials,Male,Snacks,1415943.0
+Millenials,Male,Groceries,1415208.0
+Millenials,Male,Beverages,1410674.0
+Millenials,Male,,249998.0
+Millenials,Male,Ready To Eat,790.0
+Millenials,Male,Beverage,120.0
+Unknown,Female,Beverages,314521.0
+Unknown,Female,Personal Care,309880.0
+Unknown,Female,Snacks,301854.0
+Unknown,Female,Dairy,297180.0
+Unknown,Female,Household,293731.0
+Unknown,Female,Groceries,292151.0
+Unknown,Female,,19318.0
+Unknown,Female,Baby Care,1100.0
+Unknown,Female,Essentials,250.0
+Unknown,Male,Groceries,305806.0
+Unknown,Male,Household,300102.0
+Unknown,Male,Dairy,288933.0
+Unknown,Male,Personal Care,287206.0
+Unknown,Male,Beverages,284205.0
+Unknown,Male,Snacks,281712.0
+Unknown,Male,,39499.0

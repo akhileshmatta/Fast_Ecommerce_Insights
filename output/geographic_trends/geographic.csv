@@ -1,0 +1,210 @@
+City,Tier,category,total_revenue
+AGRA,Tier 2,,8186.0
+AHMEDABAD,Tier 1,,9257.0
+Agra,Tier 2,,26727.0
+Agra,Tier2,,7852.0
+Ahmedabad,Tier 1,,23819.0
+Ahmedabad,Tier1,,3332.0
+Ahmedabad (T1),"",Personal Care,100.0
+BANGALORE,Tier 1,,3102.0
+BHOPAL,Tier 2,,1103.0
+Bangalore,Tier 1,,27067.0
+Bangalore,Tier1,Personal Care,1666731.0
+Bangalore,Tier1,Household,1631863.0
+Bangalore,Tier1,Groceries,1631810.0
+Bangalore,Tier1,Beverages,1619911.0
+Bangalore,Tier1,Dairy,1618212.0
+Bangalore,Tier1,Snacks,1595170.0
+Bangalore,Tier1,,13204.0
+Bangalore,Tier3,Beverages,800.0
+Bangalore,Tier3,Dairy,576.0
+Bengaluru,Tier 1,Beverages,1420.0
+Bengaluru,Tier 1,Ready To Eat,550.0
+Bengaluru,Tier 1,Fresh Produce,380.0
+Bengaluru,Tier 1,Dairy,70.0
+Bengaluru,Tier 1,Snack,40.0
+Bengaluru,Tier 1,Beverage,40.0
+Bhopal,Tier 2,,18826.0
+Bhopal,Tier2,,22275.0
+CHANDIGARH,Tier 2,,4396.0
+CHENNAI,Tier 1,,8923.0
+COIMBATORE,Tier 2,,5560.0
+Chandigarh,Tier 2,,18325.0
+Chandigarh,Tier2,,2580.0
+Chandigarh (T2),"",Personal Care,250.0
+Chennai,Tier 1,,26892.0
+Chennai,Tier 1,Essentials,740.0
+Chennai,Tier 1,Household,590.0
+Chennai,Tier 1,Dairy,75.0
+Chennai,Tier 1,Fresh Produce,60.0
+Chennai,Tier1,,9009.0
+Chennai,Tier1,Beverages,1052.0
+Chennai,Tier1,Snacks,886.0
+Chennai,Tier1,Household,450.0
+Chennai,Tier1,Dairy,162.0
+Chennai,Tier2,Snacks,1690132.0
+Chennai,Tier2,Dairy,1659355.0
+Chennai,Tier2,Groceries,1652459.0
+Chennai,Tier2,Beverages,1645235.0
+Chennai,Tier2,Personal Care,1622828.0
+Chennai,Tier2,Household,1591333.0
+Chennai,Tier3,Household,1170.0
+Chennai,Tier3,Beverages,591.0
+Chennai,Tier3,Snacks,232.0
+Chennai,Tier3,Groceries,58.0
+Coimbatore,Tier 2,,16207.0
+Coimbatore,Tier2,,9376.0
+DELHI,Tier 1,,12937.0
+Delhi,Tier 1,,14354.0
+Delhi,Tier 1,Baby Care,1100.0
+Delhi,Tier 1,Personal Care,360.0
+Delhi,Tier 1,Essentials,250.0
+Delhi,Tier 1,Snacks,120.0
+Delhi,Tier 1,Beverage,100.0
+Delhi,Tier 1,Beverages,80.0
+Delhi,Tier 1,Dairy,55.0
+Delhi,Tier1,Household,1639691.0
+Delhi,Tier1,Beverages,1620948.0
+Delhi,Tier1,Groceries,1612144.0
+Delhi,Tier1,Dairy,1605232.0
+Delhi,Tier1,Personal Care,1602916.0
+Delhi,Tier1,Snacks,1595151.0
+Delhi,Tier1,,11571.0
+Delhi,Tier2,Dairy,702.0
+Delhi,Tier2,Snacks,276.0
+Delhi,Tier3,Dairy,744.0
+Delhi,Tier3,Household,150.0
+Gurgaon,Tier 1,Snacks,500.0
+Gurgaon,Tier 1,Ready To Eat,240.0
+HYDERABAD,Tier 1,,3937.0
+Hyderabad,Tier 1,,9510.0
+Hyderabad,Tier1,,12124.0
+Hyderabad,Tier1,Snacks,1328.0
+Hyderabad,Tier1,Personal Care,39.0
+Hyderabad,Tier2,Dairy,264.0
+Hyderabad,Tier2,Personal Care,236.0
+Hyderabad,Tier3,Dairy,1676039.0
+Hyderabad,Tier3,Groceries,1667022.0
+Hyderabad,Tier3,Household,1648779.0
+Hyderabad,Tier3,Snacks,1633912.0
+Hyderabad,Tier3,Personal Care,1632440.0
+Hyderabad,Tier3,Beverages,1618355.0
+INDORE,Tier 2,,5988.0
+Indore,Tier 2,,21125.0
+Indore,Tier2,Snacks,1691133.0
+Indore,Tier2,Personal Care,1643041.0
+Indore,Tier2,Beverages,1640906.0
+Indore,Tier2,Household,1638437.0
+Indore,Tier2,Groceries,1637735.0
+Indore,Tier2,Dairy,1615329.0
+Indore,Tier2,,13921.0
+Indore,Tier3,Snacks,533.0
+Indore,Tier3,Beverages,164.0
+Indore,Tier3,Dairy,64.0
+JAIPUR,Tier 2,,6492.0
+Jaipur,Tier 2,,11112.0
+Jaipur,Tier2,,10992.0
+KOCHI,Tier 2,,11001.0
+KOLKATA,Tier 1,,6916.0
+Kochi,Tier 2,,23627.0
+Kochi,Tier2,,11489.0
+Kochi (T2),"",Fresh Produce,320.0
+Kochi (T2),"",Essentials,150.0
+Kolkata,Tier 1,,24640.0
+Kolkata,Tier1,Beverages,1655763.0
+Kolkata,Tier1,Dairy,1648568.0
+Kolkata,Tier1,Groceries,1647135.0
+Kolkata,Tier1,Snacks,1638942.0
+Kolkata,Tier1,Personal Care,1622181.0
+Kolkata,Tier1,Household,1606197.0
+Kolkata,Tier1,,15930.0
+Kolkata,Tier2,Personal Care,208.0
+Kolkata,Tier3,Household,405.0
+Kolkata,Tier3,Groceries,124.0
+LUCKNOW,Tier 2,,2957.0
+LUDHIANA,Tier 2,,5391.0
+Lucknow,Tier 2,,17094.0
+Lucknow,Tier 2,Essentials,180.0
+Lucknow,Tier2,,18998.0
+Ludhiana,Tier 2,,22278.0
+Ludhiana,Tier2,,14461.0
+MUMBAI,Tier 1,,7073.0
+Mumbai,Tier 1,,14228.0
+Mumbai,Tier 1,Beverages,1085.0
+Mumbai,Tier 1,Snacks,540.0
+Mumbai,Tier 1,Household,480.0
+Mumbai,Tier 1,Snack,240.0
+Mumbai,Tier 1,Beverage,120.0
+Mumbai,Tier1,Beverages,1678785.0
+Mumbai,Tier1,Household,1663065.0
+Mumbai,Tier1,Dairy,1643646.0
+Mumbai,Tier1,Snacks,1643249.0
+Mumbai,Tier1,Personal Care,1638502.0
+Mumbai,Tier1,Groceries,1599409.0
+Mumbai,Tier1,,16988.0
+Mumbai,Tier2,Personal Care,404.0
+Mumbai,Tier2,Snacks,359.0
+Mumbai,Tier2,Groceries,340.0
+Mumbai,Tier3,Groceries,748.0
+Mumbai,Tier3,Beverages,452.0
+Mumbai,Tier3,Household,324.0
+Mumbai,Tier3,Snacks,11.0
+NAGPUR,Tier 2,,22.0
+NASHIK,Tier 2,,11095.0
+Nagpur,Tier 2,,17380.0
+Nagpur,Tier2,,10734.0
+Nashik,Tier 2,,21796.0
+Nashik,Tier2,,13240.0
+Noida,Tier 1,Snacks,320.0
+PATNA,Tier 2,,7172.0
+PUNE,Tier 2,,3401.0
+Patna,Tier 2,,9790.0
+Patna,Tier1,Snacks,484.0
+Patna,Tier1,Groceries,320.0
+Patna,Tier2,,4146.0
+Patna,Tier2,Snacks,182.0
+Patna,Tier3,Dairy,1681802.0
+Patna,Tier3,Household,1676730.0
+Patna,Tier3,Personal Care,1673220.0
+Patna,Tier3,Groceries,1657811.0
+Patna,Tier3,Beverages,1646086.0
+Patna,Tier3,Snacks,1639529.0
+Pune,Tier 2,,17377.0
+Pune,Tier2,,16655.0
+SURAT,Tier 2,,5759.0
+Surat,Tier 2,,17243.0
+Surat,Tier2,,10521.0
+Unknown,"",Other,100.0
+VADODARA,Tier 2,,6513.0
+VARANASI,Tier 2,,10436.0
+VISAKHAPATNAM,Tier 2,,3563.0
+Vadodara,Tier 2,,24445.0
+Vadodara,Tier2,,10470.0
+Varanasi,Tier 2,,14130.0
+Varanasi,Tier2,,16007.0
+Visakhapatnam,Tier 2,,23223.0
+Visakhapatnam,Tier2,,10567.0
+agra,Tier 2,,7441.0
+ahmedabad,Tier 1,,6928.0
+bangalore,Tier 1,,8008.0
+bhopal,Tier 2,,3968.0
+chandigarh,Tier 2,,5021.0
+chennai,Tier 1,,172.0
+coimbatore,Tier 2,,7584.0
+delhi,Tier 1,,5348.0
+hyderabad,Tier 1,,4594.0
+indore,Tier 2,,3833.0
+jaipur,Tier 2,,3837.0
+kochi,Tier 2,,8581.0
+kolkata,Tier 1,,327.0
+lucknow,Tier 2,,4655.0
+ludhiana,Tier 2,,5526.0
+mumbai,Tier 1,,8884.0
+nagpur,Tier 2,,3589.0
+nashik,Tier 2,,7666.0
+patna,Tier 2,,7443.0
+pune,Tier 2,,7451.0
+surat,Tier 2,,5296.0
+vadodara,Tier 2,,6795.0
+varanasi,Tier 2,,5087.0
+visakhapatnam,Tier 2,,10539.0
