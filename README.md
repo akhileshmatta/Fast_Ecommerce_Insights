@@ -70,3 +70,9 @@ The project includes an interactive dashboard **`consumer_buying_pattern_dashboa
     *   Download the output CSVs.
     *   Open `consumer_buying_pattern_dashboard.pbix` in Power BI Desktop.
     *   Refresh the data source to point to your local CSV files.
+
+## Dashboard Screenshots
+
+![Consumer Pattern Analysis 1](Consumer_pattern1.png)
+
+![Consumer Pattern Analysis 2](Consumer_pattern2.png)
